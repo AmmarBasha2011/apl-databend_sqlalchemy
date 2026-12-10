@@ -3,7 +3,7 @@
  "package": "databend_sqlalchemy",
  "version": "1.0.0",
  "title": "مكتبة databend_sqlalchemy للغة APL",
- "description": "مكتبة databend_sqlalchemy للغة APL. كلمات عربية للغة APL تلف حزمة databend_sqlalchemy.",
+ "description": "موصّل SQLAlchemy لـ Databend بأسماء عربية: أنواع البيانات ومعالجة قيمها.",
  "entry": "databend_sqlalchemy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
